@@ -1,4 +1,4 @@
-The DJManager is a class that let you create DJs. You can have multiple DJs in for a single DJManager since the voice channels are in different servers
+The DJManager is a class that let you create DJs. You can have multiple DJs in a single DJManager if the voice channels are in different servers
 
 ## Functions
 
