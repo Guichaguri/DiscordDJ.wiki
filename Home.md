@@ -3,7 +3,7 @@ DiscordDJ is a [Discord](http://discordapp.com) music bot.
 ## Basic Information
 * [WIP] Installation
 * [WIP] Configuration
-* [WIP] Commands and Permissions
+* [Commands and Permissions](https://github.com/Guichaguri/DiscordDJ/wiki/Commands-and-Permissions)
 
 ## Developer Documentation
 * [WIP] DJManager
