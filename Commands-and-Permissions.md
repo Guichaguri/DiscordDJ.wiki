@@ -52,3 +52,11 @@
 * **Description:** Adds you to the Wait List
 * **Aliases:** join, join-wl, join-waitlist
 * **Default Permission:** Everyone
+
+## Playlist Request
+**Only available in Playlist Mode**
+
+* **Syntax:** playlist [file path/directory path/youtube url/soundcloud url]
+* **Description:** Adds a playlist to the queue. Only works with Youtube and Soundcloud if keys are set
+* **Aliases:** playlist, pl
+* **Default Permission:** Mute Members
