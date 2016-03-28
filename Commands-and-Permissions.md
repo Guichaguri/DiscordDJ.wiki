@@ -60,4 +60,3 @@
 * **Description:** Adds a playlist to the queue. Only works with Youtube and Soundcloud if keys are set
 * **Aliases:** playlist, pl
 * **Default Permission:** Mute Members
-.
